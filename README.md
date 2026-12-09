@@ -1,5 +1,7 @@
 # OODA-Aegis
 
+> **Source and credit.** This is a standalone copy of [CopyNinja07-07/aegis](https://github.com/CopyNinja07-07/aegis), kept with its full commit history under Apache-2.0. The research version here is authored by Nikhil Kumar (lead) and Suryansh Pratap Singh (see [Authors](#authors)). It grew out of the team's Meta Global AI Developer Hackathon 2026 entry by Nikhil, Raj and Suryansh: [0xr4j/Ooda-Aegis](https://github.com/0xr4j/Ooda-Aegis).
+
 Exploit-grounded, constraint-verified program repair with small open models.
 
 OODA-Aegis is an Observe, Orient, Decide, Act agent that repairs exploited code with Gemma 4 and treats every model output as an untrusted proposal. A static call graph finds the code an attack reaches, the Z3 SMT solver checks every proxy rule and patch before anything runs, and a gate the agent builds itself accepts a patch only when the real exploit worked before it, fails after it, and legitimate traffic is unchanged.
