@@ -1,6 +1,6 @@
 # OODA-Aegis
 
-> **Source and credit.** This is a standalone copy of [CopyNinja07-07/aegis](https://github.com/CopyNinja07-07/aegis), kept with its full commit history under Apache-2.0. The research version here is authored by Nikhil Kumar (lead) and Suryansh Pratap Singh (see [Authors](#authors)). It grew out of the team's Meta Global AI Developer Hackathon 2026 entry by Nikhil, Raj and Suryansh: [0xr4j/Ooda-Aegis](https://github.com/0xr4j/Ooda-Aegis).
+> **Source and credit.** This is a standalone copy of [CopyNinja07-07/aegis](https://github.com/CopyNinja07-07/aegis), kept with its full commit history under Apache-2.0. The research version is authored by Nikhil Kumar (lead), Suryansh Pratap Singh and Raj Jha (see [Authors](#authors)). It grew out of the team's Meta Global AI Developer Hackathon 2026 entry by Nikhil, Raj and Suryansh: [0xr4j/Ooda-Aegis](https://github.com/0xr4j/Ooda-Aegis).
 
 Exploit-grounded, constraint-verified program repair with small open models.
 
@@ -72,7 +72,7 @@ The GPU runs used two NVIDIA T4 GPUs; `aegisbench/kaggle/make_kernel.py` builds 
 ```bibtex
 @misc{kumar2026oodaaegis,
   title  = {OODA-Aegis: Exploit-Grounded, Constraint-Verified Program Repair with Code-Graph Retrieval and SMT Guardrails},
-  author = {Kumar, Nikhil and Singh, Suryansh Pratap},
+  author = {Kumar, Nikhil and Singh, Suryansh Pratap and Jha, Raj},
   year   = {2026},
   url    = {https://github.com/CopyNinja07-07/aegis}
 }
@@ -80,7 +80,7 @@ The GPU runs used two NVIDIA T4 GPUs; `aegisbench/kaggle/make_kernel.py` builds 
 
 ## Authors
 
-Nikhil Kumar (lead author) and Suryansh Pratap Singh.
+Nikhil Kumar (lead author), Suryansh Pratap Singh and Raj Jha.
 
 ## Safety note
 
